@@ -1,5 +1,5 @@
 {
-  "version": "1.3.1",
+  "version": "1.4",
   "url": "https://dloulier.fr/attesto/Attesto_Installation.exe",
-  "nouveautes": "Correction : les niveaux se trient dans l'ordre de progression, et un fichier déjà créé par Attesto n'est plus importé en double."
+  "nouveautes": "Nouveau : cartes de membre, suivi des certificats médicaux, bilan de la saison pour l'assemblée générale et stock du club (ceintures, tenues, matériel)."
 }
